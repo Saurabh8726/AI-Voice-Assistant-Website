@@ -13,7 +13,8 @@ It responds to voice commands to open websites, take notes, set reminders, searc
 
 ## 🚀 Live Demo
 
-👉 https://yourusername.github.io/AI-Voice-Assistant-WebApp/
+👉 https://saurabh8726.github.io/AI-Voice-Assistant-Website/
+
 
 *(Enable GitHub Pages and replace the link above)*
 
@@ -90,7 +91,7 @@ AI-Voice-Assistant-WebApp/
 Frontend Developer | JavaScript Enthusiast  
 Building AI & Voice-Based Web Applications 🚀  
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Saurabh8726/
 
 ---
 
