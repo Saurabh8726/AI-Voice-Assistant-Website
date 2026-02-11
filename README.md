@@ -57,5 +57,45 @@ It responds to voice commands to open websites, take notes, set reminders, searc
 ---
 
 ## 📂 Project Structure
+AI-Voice-Assistant-WebApp/
+│
+├── index.html
+├── style.css
+├── script.js
+├── 3622961.jpg
+└── README.md
+
+---
+
+## ⚙ How It Works
+
+1. Uses **Web Speech API** to convert voice to text.
+2. Processes command logic in JavaScript.
+3. Responds using **SpeechSynthesis API**.
+4. Saves notes in **LocalStorage**.
+5. Fetches jokes using a public API.
+
+---
+
+## 🌍 Browser Support
+
+⚠ Works best in **Google Chrome**  
+(Microphone permission required)
+
+---
+
+## 🧑‍💻 Author
+
+**Saurabh Pal**  
+Frontend Developer | JavaScript Enthusiast  
+Building AI & Voice-Based Web Applications 🚀  
+
+GitHub: https://github.com/yourusername
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub!
 
 
